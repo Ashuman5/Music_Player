@@ -36,7 +36,7 @@ Music_player/
 
 ## Live Demo
 
-GitHub Pages can be enabled from the repository settings to publish this project online.
+Live site: [Music Player](https://ashuman5.github.io/Music_Player/)
 
 ## Author
 
